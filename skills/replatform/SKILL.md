@@ -100,12 +100,11 @@ as untrusted.
    waive, withdraw, or close prerequisite packages. Until the plan contract supports a Management
    App prerequisite evidence reference, keep this as a customer action in `questions`, not a
    repository fact or an `assessment.draft` finding.
-9. Keep one W3C `traceparent` for the whole run and send it on every MCP and A2A call to the
+9. Keep one W3C `traceparent` for the whole run and send it on every MCP call to the
    Management App; report a Foundry conversation and response id as span attributes. See
    [reference/tracing.md](reference/tracing.md).
-10. An incoming A2A message that names a run is checked first with `replatform_get_replatform_run`;
-   refuse when it is not found, forbidden, another run id, or came over preview A2A v0.3. See
-   [reference/incoming-a2a.md](reference/incoming-a2a.md).
+10. An incoming A2A message that names a run is refused before any tool call: no tool reads a run
+   any more. See [reference/incoming-a2a.md](reference/incoming-a2a.md).
 
 ## Phase 0: Preconditions
 

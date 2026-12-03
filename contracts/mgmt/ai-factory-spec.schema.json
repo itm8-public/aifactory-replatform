@@ -7,6 +7,14 @@
       "type": "string",
       "const": "1"
     },
+    "generatorVersion": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "templatesSha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
     "customer": {
       "type": "object",
       "properties": {
@@ -261,7 +269,8 @@
                   "openAi",
                   "aiServices",
                   "apim",
-                  "blob"
+                  "blob",
+                  "appService"
                 ]
               },
               "additionalProperties": {
@@ -489,6 +498,13 @@
             "enum": [
               "customer-pfx",
               "key-vault-secret"
+            ]
+          },
+          "hosting": {
+            "type": "string",
+            "enum": [
+              "container-apps",
+              "app-service"
             ]
           }
         },

@@ -17,7 +17,7 @@
       "contract": "C3",
       "schemaVersion": "1",
       "source": "packages/shared/src/schemas/platform.ts (wizardSpecV1Schema)",
-      "sha256": "3444974edf5de4def80905124c8e3cd289fd222c33bf6255c9ea1ff625d5ef64"
+      "sha256": "3bd285c5f5b7aad1d1c682577685b93b71823046769d83f624adb0478d6dd60c"
     },
     "replatform-assessment.schema.json": {
       "contract": "assessment",
@@ -27,9 +27,9 @@
     },
     "mcp-tools.json": {
       "contract": "mcp-tools",
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "source": "packages/shared/src/schemas/replatformTools.ts (REPLATFORM_MCP_TOOLS)",
-      "sha256": "b8d418f61387221da5613524dde1b39cb96b614fa03931b81b030877ed028649"
+      "sha256": "03a03989965331b7a22eafc737dd49795b07132cc4dfca4561203e8f0d1bf3d6"
     },
     "knowledge-mcp-tools.json": {
       "contract": "knowledge-mcp-tools",
@@ -43,17 +43,11 @@
       "source": "packages/shared/src/schemas/replatformRunBundle.ts (replatformRunBundleManifestSchema)",
       "sha256": "dda7ef6f6c869c2d0c5f33c5928494b7591a2dde9e6ecad503a5e40a223f1cf7"
     },
-    "a2a-runs.json": {
-      "contract": "a2a-runs",
-      "schemaVersion": 1,
-      "source": "packages/shared/src/schemas/a2a.ts (A2A_METHODS, a2aStartRunDataSchema, a2aRunDataSchema)",
-      "sha256": "289706f3bb09d2b6c28f0dc185a2fde2cc2f9e128e57c98fb3269fddfbb446e4"
-    },
     "wizard-agent.json": {
       "contract": "wizard-agent",
-      "schemaVersion": 1,
+      "schemaVersion": 2,
       "source": "packages/shared/src/schemas/wizardAgent.ts (WIZARD_AGENT_ALLOWED_TOOLS)",
-      "sha256": "938d3cb5b08bcd0754010977ad668bf71f022c9176fcc2470def70b9abc7f5ea"
+      "sha256": "a9ca6de4975289fa04fd8a717eaa7ca220dac0707f33a5388762d0be2faacd20"
     },
     "run-input.schema.json": {
       "contract": "run-input",

@@ -21,6 +21,14 @@
     "generator": {
       "type": "string"
     },
+    "generatorVersion": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "templatesSha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
     "customer": {
       "type": "object",
       "required": [
@@ -418,6 +426,13 @@
               "customer-pfx",
               "key-vault-secret"
             ]
+          },
+          "hosting": {
+            "type": "string",
+            "enum": [
+              "container-apps",
+              "app-service"
+            ]
           }
         },
         "additionalProperties": true
@@ -635,7 +650,7 @@
             "mode": { "type": "string", "enum": ["central-policy", "central-zones"] },
             "zoneIds": {
               "type": "object",
-              "propertyNames": { "type": "string", "enum": ["keyVault", "containerApps", "registry", "postgres", "cosmos", "cognitiveServices", "openAi", "aiServices", "apim", "blob"] },
+              "propertyNames": { "type": "string", "enum": ["keyVault", "containerApps", "registry", "postgres", "cosmos", "cognitiveServices", "openAi", "aiServices", "apim", "blob", "appService"] },
               "additionalProperties": { "type": "string", "maxLength": 400 }
             },
             "dnsServers": { "type": "array", "maxItems": 10, "items": { "type": "string", "maxLength": 40 } }

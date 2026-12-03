@@ -1,6 +1,6 @@
 {
   "$comment": "Generated from packages/shared/src/schemas/wizardAgent.ts by pnpm contracts:export. Do not edit.",
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "agentName": "aifactory-wizard-agent",
   "allowedTools": [
     "replatform_get_engagement_input",
@@ -17,9 +17,7 @@
     "replatform_request_approval",
     "replatform_get_customer_summary",
     "replatform_post_wizard_proposal",
-    "replatform_create_question_packages",
-    "replatform_start_replatform_run",
-    "replatform_get_replatform_run"
+    "replatform_create_question_packages"
   ],
   "forbiddenTools": [
     "replatform_record_approval",
