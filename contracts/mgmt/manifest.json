@@ -11,7 +11,7 @@
       "contract": "C2",
       "schemaVersion": 1,
       "source": "packages/shared/src/schemas/appProposal.ts (appProposalSchema)",
-      "sha256": "0da390ca5d29e1f88ed0f7631da76e78cf167e88c9a0d887f761bf3dafa57bc0"
+      "sha256": "fdf3fa0d4550610b76cfc4478250ded73bd1a45d0df54c96b1c600ce6b63755a"
     },
     "ai-factory-spec.schema.json": {
       "contract": "C3",
@@ -23,19 +23,25 @@
       "contract": "assessment",
       "schemaVersion": 1,
       "source": "packages/shared/src/schemas/replatformAssessment.ts (assessmentCreateSchema)",
-      "sha256": "9354e23580951dc3550d75c3c6e41466b1ce5c6c71f368dc82b48a1e250bf065"
+      "sha256": "f7d9258848db276762b4bd69951c2e81fbae57b431cb25dd859945b80607d423"
     },
     "mcp-tools.json": {
       "contract": "mcp-tools",
       "schemaVersion": 2,
       "source": "packages/shared/src/schemas/replatformTools.ts (REPLATFORM_MCP_TOOLS)",
-      "sha256": "03a03989965331b7a22eafc737dd49795b07132cc4dfca4561203e8f0d1bf3d6"
+      "sha256": "2fa5ca5cd5c206d05860f4c2294bf81f7de2b81a2fb4ac185fa68a235a211a5a"
     },
     "knowledge-mcp-tools.json": {
       "contract": "knowledge-mcp-tools",
       "schemaVersion": 2,
       "source": "packages/shared/src/schemas/knowledge.ts (KNOWLEDGE_MCP_TOOLS)",
       "sha256": "a9404f36b5ddede9c1a0e22b8e960ba3e676acd8ce8066fa549e7cb8ee84c17f"
+    },
+    "mcp-v2-tools.json": {
+      "contract": "mcp-v2-tools",
+      "schemaVersion": 1,
+      "source": "packages/shared/src/schemas/mcpV2.ts (MCP_V2_TOOLS)",
+      "sha256": "228f73f25dd8cb6f57c8fa40130894f1c6d801e2391355d67dbf48c768cbc058"
     },
     "run-bundle.schema.json": {
       "contract": "run-bundle",

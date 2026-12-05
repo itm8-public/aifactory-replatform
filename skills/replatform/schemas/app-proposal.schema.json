@@ -8,7 +8,7 @@
   "required": ["schemaVersion", "source", "apps", "notes"],
   "properties": {
     "schemaVersion": { "const": 1 },
-    "source": { "enum": ["quick-scan", "replatform-agent", "wizard-agent"] },
+    "source": { "enum": ["quick-scan", "replatform-agent", "wizard-agent", "add-app"] },
     "apps": { "type": "array", "maxItems": 20, "items": { "$ref": "#/$defs/proposedApp" } },
     "notes": {
       "type": "array",

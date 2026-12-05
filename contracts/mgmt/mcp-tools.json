@@ -10650,7 +10650,8 @@
                         "enum": [
                           "quick-scan",
                           "replatform-agent",
-                          "wizard-agent"
+                          "wizard-agent",
+                          "add-app"
                         ]
                       },
                       "apps": {
@@ -11622,7 +11623,8 @@
                         "enum": [
                           "quick-scan",
                           "replatform-agent",
-                          "wizard-agent"
+                          "wizard-agent",
+                          "add-app"
                         ]
                       },
                       "apps": {
@@ -17011,7 +17013,8 @@
                 "enum": [
                   "quick-scan",
                   "replatform-agent",
-                  "wizard-agent"
+                  "wizard-agent",
+                  "add-app"
                 ]
               },
               "apps": {
